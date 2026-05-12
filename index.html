@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#E74A84" />
+    <meta name="description" content="Bethel Açaiteria e Sorveteria — sorvetes, açaís, milkshakes e picolés em Goiânia. Av. do Povo, 733 - Vila Mutirão I." />
+    <link rel="icon" href="/assets/logo-bethel.png" />
+
+    <!-- Fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Pacifico&family=Dancing+Script:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Estilos do site -->
+    <link rel="stylesheet" href="/assets/site.css" />
+
+    <title>Bethel — Açaiteria e Sorveteria | Goiânia</title>
+
+    <script>window.addEventListener("error",function(e){if(e.error instanceof DOMException&&e.error.name==="DataCloneError"&&e.message&&e.message.includes("PerformanceServerTiming")){e.stopImmediatePropagation();e.preventDefault()}},true);</script>
+    <script src="https://assets.emergent.sh/scripts/emergent-main.js"></script>
+  <script defer src="/static/js/bundle.js"></script><script>
+if(window.self!==window.top){
+  var s=document.createElement("script");s.src="/visual-edit-overlay.js";document.head.appendChild(s);
+  window.tailwind=window.tailwind||{};tailwind.config={corePlugins:{preflight:false}};var t=document.createElement("script");t.src="https://cdn.tailwindcss.com";document.head.appendChild(t);
+}
+</script>
+</head>
+  <body>
+    <noscript>Você precisa habilitar o JavaScript para uma melhor experiência.</noscript>
+
+    <!-- Mount point invisível do React (mantido por compatibilidade com a infra) -->
+    <div id="root" style="display:none"></div>
+
+    <!-- ============ HEADER ============ -->
+    <header class="bt-header" data-testid="site-header">
+      <div class="bt-header__inner">
+        <a href="#inicio" class="bt-logo" data-testid="logo-link">
+          <img src="/assets/logo-bethel.png" alt="Bethel Açaiteria e Sorveteria" />
+          <span>
+            <strong>Bethel</strong>
+            <em>Açaiteria &amp; Sorveteria</em>
+          </span>
+        </a>
+
+        <nav class="bt-nav" data-testid="main-nav">
+          <a href="#inicio" data-testid="nav-inicio">Início</a>
+          <a href="#cardapio" data-testid="nav-cardapio">Cardápio</a>
+          <a href="#destaques" data-testid="nav-destaques">Destaques</a>
+          <a href="#galeria" data-testid="nav-galeria">Galeria</a>
+          <a href="#localizacao" data-testid="nav-localizacao">Localização</a>
+        </nav>
+
+        <a
+          class="bt-btn bt-btn--whats"
+          href="https://wa.me/5562000000000?text=Olá%20Bethel!%20Quero%20fazer%20um%20pedido."
+          target="_blank"
+          rel="noopener"
+          data-testid="header-whatsapp-btn"
+        >
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+            <path d="M20.52 3.48A11.86 11.86 0 0 0 12 0C5.37 0 .03 5.34.03 11.97c0 2.11.55 4.17 1.6 5.98L0 24l6.2-1.62a11.92 11.92 0 0 0 5.79 1.48h.01c6.62 0 11.96-5.34 11.97-11.97a11.86 11.86 0 0 0-3.45-8.41ZM12 21.8h-.01a9.86 9.86 0 0 1-5.03-1.38l-.36-.21-3.68.96.98-3.59-.23-.37A9.83 9.83 0 0 1 2.2 11.97C2.2 6.55 6.58 2.18 12 2.18c2.62 0 5.08 1.02 6.93 2.87a9.74 9.74 0 0 1 2.87 6.93c0 5.42-4.38 9.82-9.8 9.82Zm5.39-7.36c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.66.15-.2.3-.76.97-.94 1.17-.17.2-.34.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.74-1.65-2.04-.17-.3-.02-.46.13-.61.13-.13.3-.34.45-.51.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.51-.07-.15-.66-1.6-.91-2.19-.24-.58-.49-.5-.66-.51-.17-.01-.37-.01-.57-.01s-.5.07-.77.37c-.27.3-1.02 1-1.02 2.43s1.05 2.83 1.2 3.02c.15.2 2.07 3.17 5.02 4.44.7.3 1.25.48 1.68.62.71.23 1.35.2 1.86.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.34Z"/>
+          </svg>
+          Pedir pelo WhatsApp
+        </a>
+
+        <button class="bt-burger" id="btBurger" aria-label="Abrir menu" data-testid="burger-btn">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+      <div class="bt-mobile-nav" id="btMobileNav" data-testid="mobile-nav">
+        <a href="#inicio">Início</a>
+        <a href="#cardapio">Cardápio</a>
+        <a href="#destaques">Destaques</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#localizacao">Localização</a>
+        <a
+          class="bt-btn bt-btn--whats"
+          href="https://wa.me/5562000000000?text=Olá%20Bethel!"
+          target="_blank"
+          rel="noopener"
+        >Pedir pelo WhatsApp</a>
+      </div>
+    </header>
+
+    <!-- ============ HERO ============ -->
+    <section class="bt-hero" id="inicio" data-testid="hero-section">
+      <div class="bt-blob bt-blob--1"></div>
+      <div class="bt-blob bt-blob--2"></div>
+      <div class="bt-blob bt-blob--3"></div>
+      <div class="bt-dots"></div>
+
+      <div class="bt-hero__grid">
+        <div class="bt-hero__content">
+          <span class="bt-eyebrow">Goiânia · Vila Mutirão I</span>
+          <h1 class="bt-hero__title">
+            <span class="bt-script">Bethel</span>
+            <span class="bt-hero__line">Açaiteria &amp; Sorveteria</span>
+          </h1>
+          <p class="bt-hero__subtitle">
+            Sorvetes, açaís e <em>sabores que encantam</em>.
+          </p>
+          <p class="bt-hero__desc">
+            Açaís cremosos, milkshakes generosos, picolés artesanais e potes para
+            levar pra casa — tudo feito com carinho, no coração do bairro.
+          </p>
+          <div class="bt-hero__ctas">
+            <a href="#cardapio" class="bt-btn bt-btn--primary" data-testid="hero-cardapio-btn">
+              Ver cardápio
+            </a>
+            <a href="#localizacao" class="bt-btn bt-btn--ghost" data-testid="hero-comochegar-btn">
+              Como chegar
+            </a>
+          </div>
+          <div class="bt-hero__meta">
+            <div><strong>+50</strong><span>sabores</span></div>
+            <div><strong>100%</strong><span>artesanal</span></div>
+            <div><strong>★ 4.9</strong><span>clientes felizes</span></div>
+          </div>
+        </div>
+
+        <div class="bt-hero__image">
+          <div class="bt-hero__ring"></div>
+          <img src="/assets/acai-tradicional.png" alt="Açaí tradicional com banana, morango e leite condensado" />
+          <div class="bt-hero__tag bt-hero__tag--1">Açaí cremoso 🫐</div>
+          <div class="bt-hero__tag bt-hero__tag--2">Milkshake Oreo 🍫</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CATEGORIAS ============ -->
+    <section class="bt-section" id="cardapio" data-testid="categories-section">
+      <div class="bt-section__head">
+        <span class="bt-script bt-script--small">o nosso</span>
+        <h2>Cardápio Bethel</h2>
+        <p>Tudo o que você ama, geladinho e do jeitinho da Bethel.</p>
+      </div>
+
+      <div class="bt-cats">
+        <article class="bt-cat" data-testid="cat-acai">
+          <div class="bt-cat__icon" style="background:#5B1C6B">
+            <!-- bowl -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h20"/><path d="M3 12a9 9 0 0 0 18 0"/><path d="M8 6a2 2 0 1 1 4 0c0 1-1 1-1 2"/><path d="M14 5a2 2 0 1 1 4 0c0 1-1 1-1 2"/></svg>
+          </div>
+          <h3>Açaís</h3>
+          <p>Cremoso, batido na hora, com os complementos que você escolher.</p>
+        </article>
+
+        <article class="bt-cat" data-testid="cat-sorvetes">
+          <div class="bt-cat__icon" style="background:#E74A84">
+            <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 11a5 5 0 0 1 10 0"/><path d="M7 11h10l-5 11Z"/><circle cx="12" cy="7" r="2"/></svg>
+          </div>
+          <h3>Sorvetes</h3>
+          <p>Mais de 50 sabores no balcão, na casquinha ou no copinho.</p>
+        </article>
+
+        <article class="bt-cat" data-testid="cat-milkshakes">
+          <div class="bt-cat__icon" style="background:#2B102F">
+            <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10l-1 14H8L7 7Z"/><path d="M9 7c0-2 1-4 3-4s3 2 3 4"/><path d="M9 12h6"/></svg>
+          </div>
+          <h3>Milkshakes</h3>
+          <p>Cremosos e geladinhos — Oreo, ninho, morango, ovomaltine e mais.</p>
+        </article>
+
+        <article class="bt-cat" data-testid="cat-picoles">
+          <div class="bt-cat__icon" style="background:#8FA878">
+            <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="3" width="10" height="14" rx="5"/><path d="M12 17v5"/></svg>
+          </div>
+          <h3>Picolés</h3>
+          <p>De fruta, ao leite ou recheados — refresca em cada mordida.</p>
+        </article>
+
+        <article class="bt-cat" data-testid="cat-complementos">
+          <div class="bt-cat__icon" style="background:#8A4F2A">
+            <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="8" r="2"/><circle cx="17" cy="10" r="2"/><circle cx="12" cy="15" r="2"/><circle cx="8" cy="17" r="1.5"/><circle cx="18" cy="16" r="1.5"/></svg>
+          </div>
+          <h3>Complementos</h3>
+          <p>Granola, leite Ninho, paçoca, calda, frutas, confeitos e mais.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ DESTAQUES ============ -->
+    <section class="bt-section bt-section--cream" id="destaques" data-testid="destaques-section">
+      <div class="bt-section__head">
+        <span class="bt-script bt-script--small">o que faz</span>
+        <h2>Destaques da Bethel</h2>
+        <p>Os queridinhos da casa que a galera não cansa de pedir.</p>
+      </div>
+
+      <div class="bt-products">
+        <article class="bt-product" data-testid="product-acai-tradicional">
+          <div class="bt-product__img">
+            <img src="/assets/acai-tradicional.png" alt="Açaí tradicional com banana, morango e leite condensado" />
+          </div>
+          <div class="bt-product__body">
+            <span class="bt-tag bt-tag--purple">Mais pedido</span>
+            <h3>Açaí Tradicional</h3>
+            <p>Açaí cremoso com banana, morango e leite condensado por cima. Aquele combo clássico que nunca decepciona.</p>
+            <a
+              class="bt-btn bt-btn--primary bt-btn--sm"
+              href="https://wa.me/5562000000000?text=Quero%20um%20Açaí%20Tradicional!"
+              target="_blank" rel="noopener"
+              data-testid="quero-acai-tradicional"
+            >Quero esse</a>
+          </div>
+        </article>
+
+        <article class="bt-product" data-testid="product-milkshake-oreo">
+          <div class="bt-product__img bt-product__img--pink">
+            <img src="/assets/milkshake-oreo.png" alt="Milkshake sabor Oreo" />
+          </div>
+          <div class="bt-product__body">
+            <span class="bt-tag bt-tag--pink">Sabor que encanta</span>
+            <h3>Milkshake Oreo</h3>
+            <p>Sorvete de creme batido com biscoito Oreo, calda de chocolate e generosos pedaços por cima.</p>
+            <a
+              class="bt-btn bt-btn--primary bt-btn--sm"
+              href="https://wa.me/5562000000000?text=Quero%20um%20Milkshake%20Oreo!"
+              target="_blank" rel="noopener"
+              data-testid="quero-milkshake-oreo"
+            >Quero esse</a>
+          </div>
+        </article>
+
+        <article class="bt-product" data-testid="product-eskimo">
+          <div class="bt-product__img bt-product__img--green">
+            <img src="/assets/interior-loja.png" alt="Balcão da Bethel com sorvetes e complementos" />
+          </div>
+          <div class="bt-product__body">
+            <span class="bt-tag bt-tag--green">Clássico</span>
+            <h3>Eskimó de Creme</h3>
+            <p>Aquele sorvete cremoso de creme, banhado em chocolate ao leite. Receita que lembra a infância.</p>
+            <a
+              class="bt-btn bt-btn--primary bt-btn--sm"
+              href="https://wa.me/5562000000000?text=Quero%20um%20Eskimó%20de%20Creme!"
+              target="_blank" rel="noopener"
+              data-testid="quero-eskimo"
+            >Quero esse</a>
+          </div>
+        </article>
+
+        <article class="bt-product" data-testid="product-potes">
+          <div class="bt-product__img bt-product__img--purple">
+            <img src="/assets/potes-1Litro.png" alt="Potes de sorvete artesanal de 1 litro" />
+          </div>
+          <div class="bt-product__body">
+            <span class="bt-tag bt-tag--purple">Para levar</span>
+            <h3>Potes de Sorvete (1L)</h3>
+            <p>Red velvet, prestígio, brigadeiro... vários sabores em potes generosos pra você curtir em casa.</p>
+            <a
+              class="bt-btn bt-btn--primary bt-btn--sm"
+              href="https://wa.me/5562000000000?text=Quero%20um%20pote%20de%20sorvete%20da%20Bethel!"
+              target="_blank" rel="noopener"
+              data-testid="quero-potes"
+            >Quero esse</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ SOBRE ============ -->
+    <section class="bt-section bt-about" data-testid="about-section">
+      <div class="bt-about__grid">
+        <div class="bt-about__img">
+          <img src="/assets/interior-loja.png" alt="Interior da loja Bethel" />
+          <div class="bt-about__sticker">
+            <span class="bt-script">sabores</span>
+            <em>que encantam</em>
+          </div>
+        </div>
+        <div class="bt-about__content">
+          <span class="bt-script bt-script--small">conheça</span>
+          <h2>Sobre a Bethel</h2>
+          <p>
+            A Bethel é uma açaiteria e sorveteria feita para quem ama sabores
+            gelados, combinações doces e momentos simples que ficam na memória.
+          </p>
+          <p>
+            Com um ambiente acolhedor e produtos cheios de sabor, a loja une
+            tradição, cuidado e aquele toque artesanal que encanta.
+          </p>
+          <ul class="bt-about__bullets">
+            <li><span>🍓</span> Ingredientes selecionados</li>
+            <li><span>💖</span> Atendimento com carinho</li>
+            <li><span>🏡</span> Ambiente família</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALERIA ============ -->
+    <section class="bt-section" id="galeria" data-testid="galeria-section">
+      <div class="bt-section__head">
+        <span class="bt-script bt-script--small">um pouquinho da</span>
+        <h2>Galeria</h2>
+        <p>Dá uma espiada nos nossos sabores e no nosso cantinho.</p>
+      </div>
+
+      <div class="bt-gallery">
+        <a class="bt-gallery__item bt-gallery__item--big" href="/assets/acai-tradicional.png" target="_blank">
+          <img src="/assets/acai-tradicional.png" alt="Açaí tradicional" />
+        </a>
+        <a class="bt-gallery__item" href="/assets/milkshake-oreo.png" target="_blank">
+          <img src="/assets/milkshake-oreo.png" alt="Milkshake Oreo" />
+        </a>
+        <a class="bt-gallery__item" href="/assets/interior-loja.png" target="_blank">
+          <img src="/assets/interior-loja.png" alt="Interior da loja" />
+        </a>
+        <a class="bt-gallery__item" href="/assets/potes-1Litro.png" target="_blank">
+          <img src="/assets/potes-1Litro.png" alt="Potes de 1 litro" />
+        </a>
+        <a class="bt-gallery__item bt-gallery__item--tall" href="/assets/interior-loja.png" target="_blank">
+          <img src="/assets/interior-loja.png" alt="Balcão Bethel" />
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ LOCALIZAÇÃO ============ -->
+    <section class="bt-section bt-section--purple" id="localizacao" data-testid="localizacao-section">
+      <div class="bt-loc__grid">
+        <div class="bt-loc__info">
+          <span class="bt-script bt-script--small bt-script--light">venha nos visitar</span>
+          <h2>Onde estamos</h2>
+          <p class="bt-loc__addr">
+            <strong>Av. do Povo, 733</strong><br/>
+            Vila Mutirão I, Goiânia — GO
+          </p>
+          <p class="bt-loc__hours">
+            <span>Aberto:</span> Todos os dias, das 14h às 22h
+          </p>
+          <div class="bt-loc__ctas">
+            <a
+              class="bt-btn bt-btn--primary"
+              href="https://www.google.com/maps/search/?api=1&query=Av.+do+Povo,+733+Vila+Mutir%C3%A3o+I+Goi%C3%A2nia+GO"
+              target="_blank" rel="noopener"
+              data-testid="maps-btn"
+            >Abrir no Google Maps</a>
+            <a
+              class="bt-btn bt-btn--ghost bt-btn--ghost-light"
+              href="https://wa.me/5562000000000?text=Olá%20Bethel!"
+              target="_blank" rel="noopener"
+              data-testid="loc-whatsapp-btn"
+            >Falar no WhatsApp</a>
+          </div>
+        </div>
+        <div class="bt-loc__map">
+          <iframe
+            title="Mapa Bethel"
+            src="https://www.google.com/maps?q=Av.+do+Povo,+733,+Vila+Mutir%C3%A3o+I,+Goi%C3%A2nia+-+GO&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="bt-footer" data-testid="site-footer">
+      <div class="bt-footer__grid">
+        <div class="bt-footer__brand">
+          <img src="/assets/logo-bethel.png" alt="Bethel" />
+          <div>
+            <strong>Bethel</strong>
+            <em>Açaiteria &amp; Sorveteria</em>
+          </div>
+        </div>
+        <div class="bt-footer__col">
+          <h4>Contato</h4>
+          <a href="https://wa.me/5562000000000" target="_blank" rel="noopener">WhatsApp</a>
+          <a href="https://instagram.com/sorveteriabethel" target="_blank" rel="noopener">@sorveteriabethel</a>
+        </div>
+        <div class="bt-footer__col">
+          <h4>Endereço</h4>
+          <p>Av. do Povo, 733<br/>Vila Mutirão I — Goiânia, GO</p>
+        </div>
+        <div class="bt-footer__col">
+          <h4>Navegue</h4>
+          <a href="#inicio">Início</a>
+          <a href="#cardapio">Cardápio</a>
+          <a href="#destaques">Destaques</a>
+          <a href="#galeria">Galeria</a>
+        </div>
+      </div>
+      <div class="bt-footer__bottom">
+        <span class="bt-script">Bethel — sabores que encantam.</span>
+        <small>© <span id="btYear"></span> Bethel Açaiteria &amp; Sorveteria. Todos os direitos reservados.</small>
+      </div>
+    </footer>
+
+    <!-- WhatsApp flutuante -->
+    <a
+      class="bt-fab"
+      href="https://wa.me/5562000000000?text=Olá%20Bethel!"
+      target="_blank" rel="noopener"
+      aria-label="Pedir pelo WhatsApp"
+      data-testid="fab-whatsapp"
+    >
+      <svg viewBox="0 0 24 24" width="28" height="28" fill="white" aria-hidden="true">
+        <path d="M20.52 3.48A11.86 11.86 0 0 0 12 0C5.37 0 .03 5.34.03 11.97c0 2.11.55 4.17 1.6 5.98L0 24l6.2-1.62a11.92 11.92 0 0 0 5.79 1.48h.01c6.62 0 11.96-5.34 11.97-11.97a11.86 11.86 0 0 0-3.45-8.41ZM12 21.8h-.01a9.86 9.86 0 0 1-5.03-1.38l-.36-.21-3.68.96.98-3.59-.23-.37A9.83 9.83 0 0 1 2.2 11.97C2.2 6.55 6.58 2.18 12 2.18c2.62 0 5.08 1.02 6.93 2.87a9.74 9.74 0 0 1 2.87 6.93c0 5.42-4.38 9.82-9.8 9.82Zm5.39-7.36c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.66.15-.2.3-.76.97-.94 1.17-.17.2-.34.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.74-1.65-2.04-.17-.3-.02-.46.13-.61.13-.13.3-.34.45-.51.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.51-.07-.15-.66-1.6-.91-2.19-.24-.58-.49-.5-.66-.51-.17-.01-.37-.01-.57-.01s-.5.07-.77.37c-.27.3-1.02 1-1.02 2.43s1.05 2.83 1.2 3.02c.15.2 2.07 3.17 5.02 4.44.7.3 1.25.48 1.68.62.71.23 1.35.2 1.86.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.34Z"/>
+      </svg>
+    </a>
+
+    <!-- JS do site -->
+    <script src="/assets/site.js" defer></script>
+
+    <!-- Badge Emergent (mantido) -->
+    <a
+      id="emergent-badge"
+      target="_blank"
+      href="https://app.emergent.sh/?utm_source=emergent-badge"
+      style="
+        display: inline-flex !important;
+        box-sizing: border-box;
+        width: 178px;
+        height: 40px;
+        padding: 8px 12px 8px 12px;
+        align-items: center !important;
+        gap: 8px;
+        border-radius: 50px !important;
+        background: #000 !important;
+        position: fixed !important;
+        bottom: 16px;
+        left: 16px;
+        text-decoration: none;
+        font-family: 'Poppins', sans-serif !important;
+        font-size: 12px !important;
+        z-index: 9999 !important;
+      "
+    >
+      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+        <path d="M15.5702 8.13142C15.7729 8.0412 16.0007 8.18878 15.9892 8.4103C15.8374 11.3192 14.0965 14.0405 11.2531 15.3065C8.40964 16.5725 5.2224 16.0453 2.95912 14.2117C2.78676 14.072 2.82955 13.804 3.03219 13.7137L4.95677 12.8568C5.04866 12.8159 5.15446 12.823 5.24204 12.8725C6.73377 13.7153 8.59176 13.8649 10.2772 13.1145C11.9626 12.3641 13.0947 10.8833 13.4665 9.21075C13.4883 9.11256 13.5539 9.02918 13.6457 8.98827L15.5702 8.13142Z" fill="white"/>
+        <path fill-rule="evenodd" clip-rule="evenodd" d="M15.3066 4.74698L15.5067 5.19653C15.5759 5.35178 15.5061 5.53366 15.3508 5.60278L1.29992 11.8586C1.14467 11.9278 0.962794 11.8579 0.893675 11.7027L0.701732 11.2716L0.693457 11.2531C-1.10317 7.21778 0.711626 2.49007 4.74692 0.693443C8.78221 -1.10318 13.51 0.711693 15.3066 4.74698ZM2.82356 8.55367C2.63552 8.63739 2.41991 8.51617 2.40853 8.31065C2.28373 6.05724 3.53858 3.85787 5.72286 2.88536C7.90715 1.91286 10.3813 2.45199 11.9724 4.05256C12.1175 4.19854 12.0633 4.43988 11.8753 4.5236L2.82356 8.55367Z" fill="white"/>
+      </svg>
+      <p style="color:#FFF;font-family:'Poppins',sans-serif;font-size:13px;font-weight:600;line-height:20px;margin:0;white-space:nowrap;">Made with Emergent</p>
+    </a>
+  <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9fac06c2c901d48d',t:'MTc3ODYxNjIwMg=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
